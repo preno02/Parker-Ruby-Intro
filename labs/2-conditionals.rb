@@ -30,3 +30,46 @@ puts die2
 # 3. create a variable for the total and write it to the screen
 total = die1 + die2
 puts "The total is: #{total}"
+
+# Continue your craps program (starting code below).
+# When executed, this program should print out two random
+# numbers, one on each line, simulating the roll of two
+# dice.
+# If the numbers add up to 7 or 11, write a message that reads
+# "YOU WIN!", if they add up to 2, 3, or 12, write a message
+# that reads "YOU LOSE!", otherwise, write a message that
+# reads "THE POINT IS {number}"
+# 
+
+if total == 7
+  puts "YOU WIN!"
+
+elsif total == 11
+  puts "YOU WIN!"
+
+elsif total == 2
+  puts "YOU LOSE"
+
+elsif total == 3
+  puts "YOU LOSE"
+
+elsif total == 12
+  puts "YOU LOSE"
+
+else
+  puts "Roll Again"
+
+end
+###########
+#
+
+# if total == 7 || total == 11
+#   puts "YOU WIN!"
+  
+# elsif total == 2 || total == 13 || total == 12
+#   puts "YOU Lose!"
+
+# else
+#   puts "The Point IS #{total}"
+
+# end

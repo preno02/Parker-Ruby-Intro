@@ -5,6 +5,13 @@
 # In Ruby, there are different *types* of data:
 
 # Numbers
+puts 3
+puts 2
+puts 2+3
+puts 2-3
+puts 5.0*3
+puts 5.0/3
+puts 5%3
 
 # Non-numbers
 
@@ -17,3 +24,5 @@
 # Combine strings and variables
 
 # String manipulation
+
+# hello

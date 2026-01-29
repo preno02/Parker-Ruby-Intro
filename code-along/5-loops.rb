@@ -8,4 +8,23 @@
 # end
 
 # Loop through tacos
-# tacos = ["carnitas", "carne asada", "pollo", "pescado"]
+tacos = ["carnitas", "carne asada", "pollo", "pescado", "sweet potato"]
+
+# index = 0
+
+# loop do
+#   if index == tacos.size
+#     break
+#  end
+
+#   flavor = tacos[index]
+#   puts "#{flavor} tacos"
+  
+#   index = index= + 1
+# end
+
+for taco in tacos
+  outs "#{taco} tacos"
+end
+
+# puts "#{tacos[index]} tacos"
